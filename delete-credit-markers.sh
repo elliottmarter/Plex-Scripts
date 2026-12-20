@@ -1,3 +1,4 @@
+#!/bin/bash
 # This will remove all credit markers in Plex, if you disable credit markers previously generated ones wont be deleted so this removes them.
 
 CONTAINER=Plex-Media-Server
